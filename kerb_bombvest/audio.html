@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- Made by Kerbline | Discord: bigbojo4763 -->
+<meta charset="utf-8"><title>Canvas Rig audio</title>
+<script>
+const release = new Audio('release.wav');
+release.preload='auto';
+release.loop=true;
+const boom = new Audio('boom.wav');
+boom.preload = 'auto';
+window.addEventListener('message', ({data}) => {
+  if(data?.action==='stopRelease' || data?.action==='release'){
+    release.pause(); release.currentTime=0;
+    if(data.action==='release'){
+      release.volume=Math.max(0,Math.min(1,data.volume));
+      release.play().catch(err=>console.warn('Release sound',err));
+    }
+    return;
+  }
+  if (data?.action !== 'boom' || !Number.isFinite(data.volume)) return;
+  boom.volume = Math.max(0, Math.min(1, data.volume));
+  boom.currentTime = 0;
+  boom.play().catch(err => console.warn('Rig audio',err));
+});
+</script>
