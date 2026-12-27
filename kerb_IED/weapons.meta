@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Made by Kerbline | Discord: bigbojo4763 -->
+<CWeaponInfoBlob>
+ <SlotNavigateOrder><Item><WeaponSlots><Item><OrderNumber value="489"/><Entry>SLOT_KRSTICKY</Entry></Item></WeaponSlots></Item></SlotNavigateOrder>
+ <SlotBestOrder><WeaponSlots><Item><OrderNumber value="489"/><Entry>SLOT_KRSTICKY</Entry></Item></WeaponSlots></SlotBestOrder>
+ <TintSpecValues/>
+ <FiringPatternAliases/>
+ <UpperBodyFixupExpressionData/>
+ <AimingInfos/>
+ <Infos><Item><Infos>
+  <Item type="CWeaponInfo">
+   <Name>WEAPON_KRSTICKY</Name>
+   <Model>w_ex_krsticky</Model>
+   <Audio>AUDIO_ITEM_STICKYBOMB</Audio>
+   <Slot>SLOT_KRSTICKY</Slot>
+   <DamageType>EXPLOSIVE</DamageType>
+   <Explosion><Default>DONTCARE</Default><HitCar>DONTCARE</HitCar><HitTruck>DONTCARE</HitTruck><HitBike>DONTCARE</HitBike><HitBoat>DONTCARE</HitBoat><HitPlane>DONTCARE</HitPlane></Explosion>
+   <FireType>PROJECTILE</FireType>
+   <WheelSlot>WHEEL_THROWABLE</WheelSlot>
+   <Group>GROUP_THROWN</Group>
+   <AmmoInfo ref="AMMO_STICKYBOMB"/>
+   <AimingInfo ref="THROWN_TARGETING"/>
+   <ClipSize value="1"/>
+   <Damage value="0.0"/>
+   <TimeBetweenShots value="1.0"/>
+   <WeaponRange value="3.0"/>
+   <PickupHash>PICKUP_WEAPON_STICKYBOMB</PickupHash>
+   <HumanNameHash>WT_KRSTICKY</HumanNameHash>
+   <StatName>STKYBMB</StatName>
+   <WeaponFlags>Thrown Throwable CarriedInHand CanLockonOnFoot</WeaponFlags>
+  </Item>
+ </Infos></Item></Infos>
+ <VehicleWeaponInfos/>
+ <WeaponSets/>
+ <Name>KERB_IED</Name>
+</CWeaponInfoBlob>

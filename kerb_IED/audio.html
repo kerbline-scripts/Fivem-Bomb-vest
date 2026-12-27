@@ -1,0 +1,9 @@
+<!doctype html>
+<!-- Made by Kerbline | Discord: bigbojo4763 -->
+<meta charset="utf-8"><title>Kerbline Phone</title><script>
+const song=new Audio('release.wav');song.loop=true;
+window.onmessage=({data})=>{
+ if(data.play){song.volume=data.volume;song.currentTime=0;song.play().catch(console.warn)}
+ else{song.pause();song.currentTime=0}
+}
+</script>
